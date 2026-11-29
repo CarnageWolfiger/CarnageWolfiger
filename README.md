@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=carnagewolfiger" alt="carnagewolfiger" /></a> </p>
 
-- 🔭 I’m currently working on [OptiTransit-Ai-Powered Commute & Crowd Predictor](CarnageWolfiger/OptiTransit)
+- 🔭 I’m currently working on [OptiTransit-Ai-Powered Commute & Crowd Predictor](https://github.com/CarnageWolfiger/OptiTransit)
 
 - 🌱 I’m currently learning **React, Springboot, System Design basics, And Data Structures and Algorithms**
 
